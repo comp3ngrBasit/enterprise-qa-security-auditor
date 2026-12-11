@@ -1,4 +1,17 @@
-# Enterprise Application QA & Security Auditor — Skill
+<div align="center">
+
+# Enterprise Application QA & Security Auditor
+
+**An AI agent skill that runs an evidence-based QA, test-automation, performance and security audit, and delivers a report with a production-readiness verdict.**
+
+![Agent Skill](https://img.shields.io/badge/Agent-Skill-6D28D9)
+![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP-Top%2010%20%C2%B7%20API%20Top%2010-000000?logo=owasp&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey.svg)](LICENSE)
+
+</div>
+
+## Overview
 
 A reusable agent skill that makes your AI assistant behave like an independent senior QA/QC, test-automation,
 performance and application-security audit team. It runs an evidence-based, end-to-end
@@ -73,3 +86,11 @@ Example prompt once the skill is installed:
 - Static and scanner findings are leads until verified; the skill labels them that way.
 - Real devices, real Safari/iOS, and production load are only covered when access is provided.
 - The verdict is a recommendation; the release decision belongs to the product owner.
+
+## License
+
+Released under the [MIT License](LICENSE).
+
+## Author
+
+**Abdul Basit**, AI/ML Engineer · [LinkedIn](https://www.linkedin.com/in/basit26) · [GitHub](https://github.com/comp3ngrBasit)
